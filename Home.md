@@ -1,4 +1,4 @@
-# ¡Bienvenido al wiki de Juice Box!
+# ¡Bienvenido a la wiki de Juice Box!
 
 ## API del motor de Juice Box
 [Ver documentación de la API del motor Juice Box](https://github.com/EdgarSabidoC/JuiceBox/wiki/API-del-motor-Juice-Box)
